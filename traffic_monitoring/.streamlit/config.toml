@@ -1,0 +1,26 @@
+# هوية الواجهة: لافتات الطرق وعلامات المسارات
+[theme]
+base = "light"
+primaryColor = "#00704A"            # أخضر لافتات الطرق
+backgroundColor = "#E8EAE6"         # خرسانة
+secondaryBackgroundColor = "#DCDFDA"
+textColor = "#1C2227"
+borderColor = "#C9CDC6"
+linkColor = "#00704A"
+redColor = "#C8283A"
+yellowColor = "#F2C200"
+blueColor = "#1597A8"
+greenColor = "#00704A"
+font = "Readex Pro:https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap"
+headingFontWeights = [650, 600, 550]
+baseRadius = "6px"
+buttonRadius = "4px"
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#DCDFDA"
+
+[theme.sidebar]
+backgroundColor = "#2A3036"         # أسفلت
+secondaryBackgroundColor = "#353C43"
+textColor = "#E6E8E3"
+primaryColor = "#F2C200"
+borderColor = "#3E464E"

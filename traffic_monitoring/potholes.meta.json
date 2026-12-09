@@ -1,0 +1,14 @@
+{
+  "epochs": 100,
+  "best_epoch": 62,
+  "precision": 0.7296,
+  "recall": 0.61337,
+  "map50": 0.68774,
+  "map5095": 0.37134,
+  "base_model": "yolo11s.pt",
+  "images": {
+    "train": 994,
+    "val": 249
+  },
+  "trained_at": "2026-11-24 06:18"
+}

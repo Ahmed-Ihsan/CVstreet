@@ -1,0 +1,5 @@
+.claude/
+CVstreat.zip
+traffic_monitoring/datasets/
+traffic_monitoring/runs/
+.pytest_cache/

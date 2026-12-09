@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+opencv-python>=4.8
+lap>=0.5.12
+streamlit>=1.35
+pandas>=2.0
+plotly>=5.18
+pyyaml>=6.0
+yt-dlp[default]>=2025.1.1   # يتضمن yt-dlp-ejs، ويتطلب node أو deno
+pytest>=8.0
+
+# اختياري: قراءة اللوحات
+# easyocr>=1.7

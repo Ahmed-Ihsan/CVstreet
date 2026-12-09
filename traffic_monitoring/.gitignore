@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+venv/
+*.pt
+*.db
+uploads/
+snapshots/
+*.mp4
+heatmaps/

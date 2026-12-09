@@ -1,0 +1,10 @@
+# ملف بيانات تدريب كشف الحفر بصيغة Ultralytics YOLO.
+# ضع الصور والتسميات بالهيكل التالي (تسمية كل صورة .txt بجانبها بصيغة YOLO):
+#   datasets/potholes/images/train/*.jpg   datasets/potholes/labels/train/*.txt
+#   datasets/potholes/images/val/*.jpg     datasets/potholes/labels/val/*.txt
+# المسار "path" نسبيّ إلى مجلد المشروع traffic_monitoring.
+path: datasets/potholes
+train: images/train
+val: images/val
+names:
+  0: pothole
